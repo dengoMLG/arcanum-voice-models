@@ -1,0 +1,10 @@
+Speech recognition files for the Vintage Story mod "Arcanum: Epic Voice Spells"
+
+Engine: Vosk 0.3.45 by Alpha Cephei, https://github.com/alphacep/vosk-api
+Native binaries from the Windows AMD64 and manylinux x86_64 wheels, https://pypi.org/project/vosk/0.3.45/
+Models from https://alphacephei.com/vosk/models:
+vosk-model-small-en-us-0.15, vosk-model-small-ru-0.22, vosk-model-small-uk-v3-small
+Ukrainian model by Speech Recognition for Ukrainian, https://github.com/egorsmkv/speech-recognition-uk
+Apache License 2.0 in LICENSE applies to Vosk and these models.
+The Windows runtime includes GCC support libraries (GCC Runtime Library Exception) and MinGW-w64 winpthreads.
+The files are unchanged, only repacked: one archive per system and per language.
